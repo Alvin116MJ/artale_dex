@@ -1,0 +1,13 @@
+# 忽略虛擬環境
+venv/
+
+# Python 編譯暫存檔
+__pycache__/
+*.pyc
+
+# 測試或中間資料
+debug.html
+artale_monsters.json
+
+# 機密設定
+.env
